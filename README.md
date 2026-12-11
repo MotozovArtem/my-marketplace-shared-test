@@ -1,3 +1,3 @@
-# My plugin share test
+# My marketplace share test
 
-Simple skill to test, how it will be updated and shared in team.
+Marketplace with the simple plugin and skill - show current version.

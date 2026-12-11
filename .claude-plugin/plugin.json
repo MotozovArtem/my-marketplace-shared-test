@@ -1,9 +1,0 @@
-{
-    "name": "my-plugin-share-test",
-    "description": "Sharing the some sort of Claude skills in team",
-    "version": "1.0.0",
-    "author": {
-        "name": "Artem Motozov",
-        "email": "motozov.a.v@gmail.com"
-    }
-}

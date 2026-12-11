@@ -1,0 +1,14 @@
+{
+    "name": "my-marketplace-share-test",
+    "description": "Plugins for my team",
+    "owner": {
+        "name": "Artem Motozov"
+    },
+    "plugins": [
+        {
+            "name": "my-version",
+            "source": "./plugins/my-version",
+            "description": "A plugin that returns the version of the plugin."
+        }
+    ]
+}
